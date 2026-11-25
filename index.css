@@ -1235,6 +1235,7 @@
   }
   .dl-rust-row .dl-lite-main { flex: 1; min-width: 0; }
   .dl-rust-row .dl-lite-name { white-space: nowrap; flex-wrap: nowrap; }
+  .dl-rust-row .dl-lite-desc strong { color: #edbc3c; }
   .dl-rust-badge {
     font-family: var(--font-bold);
     font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap;
