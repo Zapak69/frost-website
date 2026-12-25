@@ -2225,9 +2225,10 @@
   }
   .capes-showcase-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 16px;
-    margin-bottom: 48px;
+    max-width: 1080px;
+    margin: 0 auto 48px;
   }
   .capes-showcase-card {
     min-width: 0;
@@ -2253,7 +2254,7 @@
   .capes-showcase-preview {
     position: relative;
     container-type: inline-size;
-    aspect-ratio: 300 / 392;
+    height: 176px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2261,8 +2262,14 @@
     background: radial-gradient(circle at 50% 40%, rgba(79,200,248,0.12), transparent 70%);
     overflow: hidden;
   }
+  .capes-showcase-art {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 22px rgba(0,0,0,0.5));
+  }
   .capes-showcase-flat {
-    width: 46%;
+    width: 84px;
     aspect-ratio: 10 / 16;
     background-size: 640% 200%;
     background-position: 1.852% 6.25%;
@@ -2283,7 +2290,7 @@
     to { opacity: 1; }
   }
   .capes-3d {
-    --u: 6.3cqw;
+    --u: 8px;
     width: calc(var(--u) * 10);
     height: calc(var(--u) * 16);
     perspective: 520px;
@@ -2336,11 +2343,18 @@
   .capes-3d-bottom { transform: rotateX(-90deg) translateZ(calc(var(--u) * 8)); }
   .capes-showcase-meta {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
     min-width: 0;
   }
+  .capes-showcase-count {
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
   .capes-showcase-name {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -2506,9 +2520,9 @@
     background: rgba(79,200,248,0.16);
     color: var(--frost-blue);
   }
-  @media (max-width: 1100px) {
+  @media (max-width: 820px) {
     .capes-showcase-grid {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
     }
   }
   @media (max-width: 600px) {
@@ -2516,8 +2530,10 @@
       padding: 70px 16px 40px;
     }
     .capes-showcase-grid {
-      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
+    }
+    .capes-showcase-preview {
+      height: 150px;
     }
   }
   @media (prefers-reduced-motion: reduce) {
